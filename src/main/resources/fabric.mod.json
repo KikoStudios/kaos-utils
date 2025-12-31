@@ -1,37 +1,37 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "kaos-utilities",
 	"version": "${version}",
-	"name": "Example mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "KAOS Utilities",
+	"description": "A comprehensive mod designed to help you configure and manage your SMP and survival servers with powerful utilities and tools.",
 	"authors": [
-		"Me!"
+		"Kaos"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
 	"license": "CC0-1.0",
-	"icon": "assets/modid/icon.png",
+	"icon": "assets/kaos-utilities/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.example.ExampleMod"
+			"com.kaos.KaosUtilities"
 		],
 		"client": [
-			"com.example.ExampleModClient"
+			"com.kaos.KaosUtilitiesClient"
 		]
 	},
 	"mixins": [
-		"modid.mixins.json",
+		"kaos-utilities.mixins.json",
 		{
-			"config": "modid.client.mixins.json",
+			"config": "kaos-utilities.client.mixins.json",
 			"environment": "client"
 		}
 	],
 	"depends": {
 		"fabricloader": ">=0.18.2",
-		"minecraft": "~1.21.11",
+		"minecraft": "~1.21.1",
 		"java": ">=21",
 		"fabric-api": "*"
 	},
